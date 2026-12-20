@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import CaseStudies from '../components/CaseStudies.astro';
+import Career from '../components/Career.astro';
+import Learning from '../components/Learning.astro';
+import Contact from '../components/Contact.astro';
+import { profile } from '../data/profile';
+---
+<Layout title={`${profile.name} | ${profile.role}`}>
+  <Header />
+  <main id="main">
+    <Hero />
+    <CaseStudies />
+    <Career />
+    <Learning />
+  </main>
+  <Contact />
+</Layout>

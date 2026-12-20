@@ -1,0 +1,17 @@
+---
+import { profile } from '../data/profile';
+const links = [
+  ['Work', '/#work'],
+  ['Career', '/#career'],
+  ['Learning', '/#learning'],
+  ['Contact', '/#contact'],
+];
+---
+<header class="site-header">
+  <div class="wrap">
+    <a class="name" href="/">{profile.name}</a>
+    <nav aria-label="Main">
+      <ul>{links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,18 @@
+---
+import { learning } from '../data/learning';
+---
+<section id="learning" aria-labelledby="learning-title">
+  <div class="wrap">
+    <h2 id="learning-title">Learning and experiments</h2>
+    <div class="items">
+      {learning.map((l) => (
+        <article>
+          <h3>{l.title}</h3>
+          <p class="meta">{l.status}</p>
+          <p>{l.body}</p>
+          <p><a href={l.link.href}>{l.link.label}</a></p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

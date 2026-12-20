@@ -1,0 +1,15 @@
+---
+const ys = [0, 44, 88];
+---
+<svg class="diagram" viewBox="0 0 420 400" role="img" aria-label="Before, the mobile app connected directly to each web page. After, a small service sits between the mobile app and the web pages.">
+  <text x="16" y="28" class="title">Before</text>
+  {ys.map((y) => <path class="tangle" d={`M106 78C190 78 200 ${y + 60} 300 ${y + 60}M106 108C200 108 190 ${y + 60} 300 ${y + 60}M106 138C190 138 210 ${y + 60} 300 ${y + 60}`} />)}
+  <rect x="16" y="48" width="90" height="120" class="box" /><text x="61" y="104">Mobile</text><text x="61" y="124">app</text>
+  {ys.map((y) => <g><rect x="300" y={y + 43} width="104" height="34" class="box" /><text x="352" y={y + 65}>Web page</text></g>)}
+  <path class="divide" d="M16 200H404" />
+  <text x="16" y="236" class="title">After</text>
+  <path class="flow" d="M106 314H300M274 270V358M274 270H300M274 358H300" />
+  <rect x="16" y="254" width="90" height="120" class="box" /><text x="61" y="310">Mobile</text><text x="61" y="330">app</text>
+  <rect x="140" y="280" width="104" height="68" class="shared" /><text x="192" y="320" class="on">Service</text>
+  {ys.map((y) => <g><rect x="300" y={y + 253} width="104" height="34" class="box" /><text x="352" y={y + 275}>Web page</text></g>)}
+</svg>

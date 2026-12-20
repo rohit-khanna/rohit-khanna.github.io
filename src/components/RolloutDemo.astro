@@ -1,0 +1,18 @@
+---
+// 120 visitors in a fixed shuffled order. Illustrative only, not real figures.
+const dots = Array.from({ length: 120 }, (_, i) => (i * 73 + 31) % 120);
+const group = (n: number) => (n < 7 ? 'first' : n < 48 ? 'wider' : 'rest');
+const stages = [['small', 'Small test'], ['wider', 'Wider rollout'], ['all', 'Everyone']];
+---
+<div class="rollout">
+  <fieldset>
+    <legend>Who sees the new version</legend>
+    <div class="stages">
+      {stages.map(([id, label], i) => (
+        <label><input type="radio" name="stage" id={`stage-${id}`} checked={i === 0} /><span>{label}</span></label>
+      ))}
+    </div>
+  </fieldset>
+  <div class="dots" aria-hidden="true">{dots.map((n) => <i class={group(n)}></i>)}</div>
+  <p class="key"><span class="new">New version</span><span class="old">Current version</span></p>
+</div>

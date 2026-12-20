@@ -1,0 +1,15 @@
+---
+const apps = [0, 1, 2, 3];
+---
+<svg class="diagram" viewBox="0 0 420 400" role="img" aria-label="Content authors edit in the CMS. The CMS feeds one shared header and footer, which appears in every app.">
+  <path class="flow" d="M210 74V136M210 206V246M58 286V246H362V286M159 286V246M261 286V246" />
+  <rect x="85" y="16" width="250" height="58" class="box" /><text x="210" y="51">Authors edit in the CMS</text>
+  <rect x="65" y="136" width="290" height="70" class="shared" /><text x="210" y="177" class="on">Shared header and footer</text>
+  {apps.map((i) => (
+    <g transform={`translate(${16 + i * 101.3} 286)`}>
+      <rect width="84" height="78" class="box" /><rect width="84" height="15" class="shared" /><rect y="68" width="84" height="10" class="shared" />
+      <rect x="10" y="27" width="40" height="6" class="fill" /><rect x="10" y="40" width="64" height="4" class="fill" /><rect x="10" y="50" width="52" height="4" class="fill" />
+    </g>
+  ))}
+  <text x="210" y="390" class="note">Every app, updated in real time</text>
+</svg>

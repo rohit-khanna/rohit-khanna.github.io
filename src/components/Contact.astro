@@ -1,0 +1,13 @@
+---
+import { profile } from '../data/profile';
+---
+<footer id="contact" class="contact" aria-label="Contact">
+  <div class="wrap">
+    <p class="quote">“Happy to talk about frontend architecture, AI-native software development or leading engineering teams.”</p>
+    <ul>
+      <li><a href={`mailto:${profile.email}`}>{profile.email}</a></li>
+      <li><a href={profile.linkedin}>LinkedIn</a></li>
+      <li><a href={profile.github}>GitHub</a></li>
+    </ul>
+  </div>
+</footer>
