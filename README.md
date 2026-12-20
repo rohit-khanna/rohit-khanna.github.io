@@ -24,7 +24,7 @@ Colors, fonts and spacing are in `src/styles/global.css`.
 | `npm run build` | Checks the types and builds to `dist/` |
 | `npm test` | Runs the Playwright tests on the last build. The first time, run `npx playwright install chromium`. |
 
-Each push to `master` runs the tests, then deploys to GitHub Pages.
+Each push to `master` builds the site, then deploys it to GitHub Pages.
 
 ## Also here
 
